@@ -6,7 +6,8 @@ import Lattice.Object.IBinary;
 import Lattice.Object.Capabilities.Schedulable;
 
 export namespace LatticeCxxPlugin {
-    class CxxBinary final : public Lattice::Object::IBinary, public Lattice::Object::Capabilities::Schedulable {
+    class CxxBinary final : public Lattice::Object::IBinary,
+                            public Lattice::Object::Capabilities::Schedulable {
         public:
             CxxBinary(Constructable, const std::string &identifier);
 

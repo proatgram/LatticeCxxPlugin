@@ -6,7 +6,8 @@ import Lattice.Object.ILibrary;
 import Lattice.Object.Capabilities.Schedulable;
 
 export namespace LatticeCxxPlugin {
-    class CxxLibrary final : public Lattice::Object::ILibrary, public Lattice::Object::Capabilities::Schedulable {
+    class CxxLibrary final : public Lattice::Object::ILibrary,
+                             public Lattice::Object::Capabilities::Schedulable {
         public:
             CxxLibrary(Constructable, const std::string &identifier);
 
